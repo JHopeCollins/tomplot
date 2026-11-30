@@ -1,3 +1,6 @@
+"""
+A tomplot example, for making a quick single plot from a Firedrake Function.
+"""
 from os.path import abspath, dirname
 from firedrake import *
 import matplotlib.pyplot as plt
